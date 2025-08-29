@@ -1,0 +1,21 @@
+amount,category,payment_method,date,description,tag
+120.50,Food,Gpay,2023-01-05,Lunch at cafe,work meal
+850.00,Rent,Check,2023-01-10,Monthly rent payment,essential
+75.30,Groceries,Cash,2023-01-12,Weekly groceries,home
+45.00,Entertainment,Amazonpay,2023-01-15,Movie tickets,weekend
+25.75,Transportation,Gpay,2023-01-18,Subway fare,commute
+120.00,Utilities,Phonepay,2023-01-20,Electricity bill,monthly
+15.99,Food,Cash,2023-01-22,Coffee and snack,break
+200.00,Groceries,Gpay,2023-01-25,Monthly staples,essential
+65.40,Entertainment,Amazonpay,2023-01-28,Bowling night,friends
+12.50,Transportation,Cash,2023-02-01,Bus fare,commute
+90.00,Food,Phonepay,2023-02-03,Dinner with friends,social
+850.00,Rent,Check,2023-02-10,Monthly rent payment,essential
+150.00,Utilities,Gpay,2023-02-12,Internet bill,monthly
+32.75,Groceries,Cash,2023-02-15,Fruits and veggies,health
+50.00,Entertainment,Amazonpay,2023-02-18,Concert ticket,splurge
+18.30,Transportation,Gpay,2023-02-20,Taxi ride,urgent
+45.60,Food,Phonepay,2023-02-22,Takeout dinner,lazy day
+75.00,Groceries,Cash,2023-02-25,Cleaning supplies,home
+30.00,Entertainment,Gpay,2023-02-28,Video game purchase,hobby
+110.50,Utilities,Check,2023-03-05,Water bill,monthly

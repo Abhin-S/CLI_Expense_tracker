@@ -1,0 +1,13 @@
+amount,category,payment_method,date,description,tag
+68.90,Food,Gpay,2023-03-08,Brunch with family,weekend
+22.40,Transportation,Cash,2023-03-10,Train ticket,commute
+180.00,Groceries,Gpay,2023-03-12,Monthly bulk purchase,essential
+29.99,Entertainment,Amazonpay,2023-03-15,Streaming subscription,monthly
+850.00,Rent,Check,2023-03-18,Monthly rent payment,essential
+55.60,Food,Phonepay,2023-03-20,Office lunch,work meal
+14.75,Transportation,Gpay,2023-03-22,Bike rental,exercise
+95.30,Utilities,Check,2023-03-25,Gas bill,monthly
+42.50,Food,Cash,2023-03-28,Quick breakfast,on-the-go
+120.00,Entertainment,Amazonpay,2023-04-02,Theme park ticket,family fun
+33.25,Groceries,Gpay,2023-04-05,Snacks and drinks,party
+70.80,Transportation,Phonepay,2023-04-08,Ride-sharing,late night

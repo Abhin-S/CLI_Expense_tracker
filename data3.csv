@@ -1,0 +1,17 @@
+amount,category,payment_method,date,description,tag
+38.75,Food,Cash,2023-04-10,Quick breakfast,on-the-go
+15.50,Transportation,Gpay,2023-04-12,Bus fare,commute
+210.00,Groceries,Phonepay,2023-04-15,Organic groceries,health
+850.00,Rent,Check,2023-04-18,Monthly rent payment,essential
+24.99,Entertainment,Amazonpay,2023-04-20,Book purchase,hobby
+67.30,Food,Gpay,2023-04-22,Dinner delivery,lazy day
+45.60,Utilities,Check,2023-04-25,Phone bill,monthly
+18.00,Transportation,Cash,2023-04-28,Metro card refill,commute
+92.40,Groceries,Gpay,2023-05-02,Pet supplies,pet care
+50.00,Entertainment,Amazonpay,2023-05-05,Museum tickets,family fun
+12.80,Food,Phonepay,2023-05-08,Coffee break,work meal
+135.00,Utilities,Gpay,2023-05-10,Cable bill,monthly
+29.45,Transportation,Cash,2023-05-12,Parking fee,errand
+73.20,Groceries,Gpay,2023-05-15,Weekend BBQ supplies,party
+850.00,Rent,Check,2023-05-18,Monthly rent payment,essential
+60.00,Entertainment,Amazonpay,2023-05-20,Concert merch,splurge
